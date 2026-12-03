@@ -29,11 +29,11 @@ However, the camera on this video is practically fully static, the only moving p
 <table>
   <tr>
     <td align="center"><img src="assets/video1.png" width="100%"><br>video1</td>
-    <td align="center"><img src="assets/video2.png" width="100%"><br>video2</td>
+    <td align="center"><img src="assets/video2.png" width="75%"><br>video2</td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/video3.png" width="50%"><br>video3</td>
-    <td align="center"><img src="assets/video4.png" width="50%"><br>video4</td>
+    <td align="center"><img src="assets/video3.png" width="100%"><br>video3</td>
+    <td align="center"><img src="assets/video4.png" width="75%"><br>video4</td>
   </tr>
 </table>
 
@@ -50,8 +50,8 @@ Training time on L4 GPU took ~3 hours.
 For evaluation 2 videos were used: one given in the task and the other https://www.pexels.com/video/cars-on-street-and-highway-12293817/
 <table>
   <tr>
-    <td align="center"><img src="assets/eval1.gif" width="100%"><br>eval1</td>
-    <td align="center"><img src="assets/eval2.gif" width="100%"><br>eval2</td>
+    <td align="center"><img src="assets/eval1.gif" width="75%"><br>eval1</td>
+    <td align="center"><img src="assets/eval2.gif" width="75%"><br>eval2</td>
   </tr>
 </table>
 Due to limited time I didn't perform distance estimation, but visually second video seems to be filmed from higher altitude, so I compared them without statement about distance.
@@ -75,8 +75,8 @@ Most false positives on the first video are objects, that were highly underrepre
 On demos it is seen how flickering and rapidly changing are the bounding boxes and what "distracts" model the most.
 <table>
   <tr>
-    <td align="center"><img src="assets/bboxes.gif" width="100%"><br>results1</td>
-    <td align="center"><img src="assets/bboxes2.gif" width="100%"><br>results2</td>
+    <td align="center"><img src="assets/bboxes.gif" width="75%"><br>results1</td>
+    <td align="center"><img src="assets/bboxes2.gif" width="75%"><br>results2</td>
   </tr>
 </table>
 
