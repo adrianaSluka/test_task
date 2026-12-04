@@ -86,3 +86,7 @@ Possible points for future work on this task:
 * enlarge the training data set with more diverse sceneries, so that it covers more of possible real life scenarios and makes model more robust to settings
 * compare the from-scratch detector against a COCO-pretrained YOLO11 (for example) trained on the same data, to test whether the high-confidence false positives come from target-specific features learned from a small dataset
 * make a deeper research on tiny object detection to enhance the labeling quality on complicated videos
+
+## AI usage
+Claude chat was used to faster write code and figure out things I didn't have a practical experience in :)
+
